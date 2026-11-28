@@ -169,7 +169,7 @@ main .mgs{position:absolute;left:0;right:0;top:0;height:0}
     <p class="names"><b>V. Mano</b><em>&amp;</em><b>P. Geetha</b></p>
     <p class="say">We warmly invite you to join us in celebrating the blessing of our new home.</p>
     <div class="date" role="group" aria-label="Wednesday, 16 December 2026"><span>Wed</span><div><b>16</b></div><span>Dec 2026</span></div>
-    <div class="plan"><p><small>Pooja</small><b>5:00 PM</b></p><i></i><p><small>Lunch starts at</small><b>12:00 PM</b></p></div>
+    <div class="plan"><p><small>Pooja</small><b>5:00 AM</b></p><i></i><p><small>Lunch starts at</small><b>12:00 PM</b></p></div>
     <p class="addr">A-Block, 7th Floor, Flat No. 705,<br>Ankuraa Meridian,<br>Belathur, Kadugodi, Bengaluru</p>
     <p class="comp">With best compliments<b>V. Somasekhar &amp; S. Basamma</b><b>V. Naga Chandra Sekhar &amp; M. Sowmya</b><b>V. Gunvith</b></p>
     <div class="pets" aria-hidden="true">
@@ -182,7 +182,7 @@ main .mgs{position:absolute;left:0;right:0;top:0;height:0}
   <div class="below">
     <div class="btns rise d1">
       <a class="btn p" href="https://maps.app.goo.gl/dUaupUhZR21zFPLV6?g_st=aw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>Get directions</a>
-      <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gruha%20Pravesam%20%E2%80%94%20V.%20Mano%20%26%20P.%20Geetha&dates=20261216T120000/20261216T190000&ctz=Asia/Kolkata&location=A-Block%2C%207th%20Floor%2C%20Flat%20No.%20705%2C%20Ankuraa%20Meridian%2C%20Belathur%2C%20Kadugodi%2C%20Bengaluru&details=Lunch%20starts%20at%2012%3A00%20PM.%20Pooja%20at%205%3A00%20PM.%20Directions%3A%20https%3A%2F%2Fmaps.app.goo.gl%2FdUaupUhZR21zFPLV6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3.500v4M15.500 3.500v4"/></svg>Add to calendar</a>
+      <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gruha%20Pravesam%20%E2%80%94%20V.%20Mano%20%26%20P.%20Geetha&dates=20261216T050000/20261216T140000&ctz=Asia/Kolkata&location=A-Block%2C%207th%20Floor%2C%20Flat%20No.%20705%2C%20Ankuraa%20Meridian%2C%20Belathur%2C%20Kadugodi%2C%20Bengaluru&details=Pooja%20at%205%3A00%20AM.%20Lunch%20starts%20at%2012%3A00%20PM.%20Directions%3A%20https%3A%2F%2Fmaps.app.goo.gl%2FdUaupUhZR21zFPLV6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3.500v4M15.500 3.500v4"/></svg>Add to calendar</a>
     </div>
     <div class="lamps rise d2"><div class="diya" aria-hidden="true"><i></i></div><p class="count" id="count"></p><div class="diya" aria-hidden="true"><i></i></div></div>
     <svg class="rangoli" id="rangoli" viewBox="-110 -110 220 220" aria-hidden="true"></svg>
@@ -268,8 +268,8 @@ main .mgs{position:absolute;left:0;right:0;top:0;height:0}
   window.addEventListener('resize',function(){ if(run) size(); });
 
   /* days to go, counted in India time */
-  (function(){ var el=$('count'), day=Date.UTC(2026,11,16)-5.5*3600e3, now=Date.now(), n=Math.ceil((day-now)/864e5), start=day+12*3600e3;
-    if(now>start+8*3600e3) el.textContent='Thank you for coming';
+  (function(){ var el=$('count'), day=Date.UTC(2026,11,16)-5.5*3600e3, now=Date.now(), n=Math.ceil((day-now)/864e5), start=day+5*3600e3;
+    if(now>start+10*3600e3) el.textContent='Thank you for coming';
     else if(now>=day) el.textContent='It\'s today';
     else el.textContent=n===1?'Tomorrow':n+' days to go'; })();
 })();
